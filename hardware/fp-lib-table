@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "12-220_Inverter_footprint_lib")(type "KiCad")(uri "${KIPRJMOD}/12-220_Inverter_footprint_lib.pretty")(options "")(descr ""))
+)

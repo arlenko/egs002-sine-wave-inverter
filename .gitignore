@@ -1,0 +1,40 @@
+# ---- KiCad ----
+
+# Automatic backups and local history
+*-backups/
+.history/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*~
+_autosave-*
+\#auto_saved_files#
+
+# Lock files
+*.lck
+~*.lck
+
+# Per-user project settings (layer visibility, open windows, etc.)
+*.kicad_prl
+
+# Caches
+fp-info-cache
+*.cache
+
+# Netlist / export leftovers
+*.net
+*.dsn
+*.ses
+*.xml
+*.csv
+*.erc
+*.drc
+*.rpt
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

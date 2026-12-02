@@ -1,0 +1,275 @@
+(footprint "TO-220_wide_side_legs_offset"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TO-220-3, Vertical, RM 2.54mm, see https://www.vishay.com/docs/66542/to-220-1.pdf, generated with kicad-footprint-generator TO_SOT_THT_generate.py")
+	(tags "TO-220-3 Vertical RM 2.54mm")
+	(property "Reference" "REF**"
+		(at 2.54 -4.1 0)
+		(layer "F.SilkS")
+		(uuid "f36cda08-ec0c-4513-a795-b93c43075014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-220_wide_side_legs_offset"
+		(at 2.54 2.2 0)
+		(layer "F.Fab")
+		(uuid "0fb2e381-f9b2-4837-8164-df8bfac753f3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b807db3-a1f1-40cd-b02a-8519f62455dd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0d717620-7409-43f4-9c60-4923da22bf5f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.57 -3.26)
+		(end 7.65 -3.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c8a54238-d2ee-42e0-b941-ba10cc72e789")
+	)
+	(fp_line
+		(start -2.57 -1.88)
+		(end 7.65 -1.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e4f266f1-dc92-41b7-9503-40ba7c9bc37d")
+	)
+	(fp_line
+		(start -2.57 3.9)
+		(end -2.57 -3.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa3b20ec-db18-4a26-8d30-9f96391479ba")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "72d3765e-0831-45a5-8b51-db1272441dec")
+	)
+	(fp_line
+		(start 0.69 -3.26)
+		(end 0.69 -1.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d1139398-c753-4463-9609-a522c90e0a78")
+	)
+	(fp_line
+		(start 4.39 -3.26)
+		(end 4.39 -1.88)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a07bd4a-5f03-46d2-ab96-8c5de11daffc")
+	)
+	(fp_line
+		(start 5.08 0)
+		(end 5.08 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c48a0272-5989-446f-9fa6-3b4084c70a47")
+	)
+	(fp_line
+		(start 7.65 -3.26)
+		(end 7.65 3.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a7a4dd7-e476-4611-80a8-dab642188a53")
+	)
+	(fp_line
+		(start 7.65 3.9)
+		(end -2.57 3.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3fe70ec9-99ac-4c85-be30-779632cf80a6")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.55 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "bfed8e88-4c8b-417f-bfae-bc9cd7f9b7b6")
+	)
+	(fp_circle
+		(center 5.08 0)
+		(end 5.63 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "0514f6c4-7372-4d5c-99b8-bad02e7c2b38")
+	)
+	(fp_rect
+		(start -2.71 -3.4)
+		(end 7.79 4.04)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7b020b8e-3329-484e-ad84-c7db81abdbb6")
+	)
+	(fp_line
+		(start -2.46 -1.88)
+		(end 7.54 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "51157e1c-828e-4240-afcf-89a4ec5b2b87")
+	)
+	(fp_line
+		(start 0.69 -3.15)
+		(end 0.69 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b41f3d71-1757-4d14-9956-53fff47b006d")
+	)
+	(fp_line
+		(start 4.39 -3.15)
+		(end 4.39 -1.88)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a8d0c8ab-3856-4141-a83c-35ba0b5413d2")
+	)
+	(fp_rect
+		(start -2.46 -3.15)
+		(end 7.54 3.79)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "627472df-056b-4ea0-87f3-89e391869e10")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 -0.95 0)
+		(layer "F.Fab")
+		(uuid "0898736a-951a-4444-8289-19996c73990d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 2.54)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1312335958)
+		(uuid "f070941c-ff06-4c26-9a7e-34c4c44c1845")
+	)
+	(pad "2" thru_hole oval
+		(at 2.54 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d17c350d-1e7e-4122-bb92-39c9e7742ab0")
+	)
+	(pad "3" thru_hole oval
+		(at 5.08 2.54)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8099210c-27c1-4746-a783-7af5150879c0")
+	)
+	(group ""
+		(uuid "0e3b0ac1-b138-4c74-bc3a-7f0701b6b872")
+		(members "72d3765e-0831-45a5-8b51-db1272441dec" "bfed8e88-4c8b-417f-bfae-bc9cd7f9b7b6")
+	)
+	(group ""
+		(uuid "5fbf5314-817f-481f-b609-777c3b971f99")
+		(members "0514f6c4-7372-4d5c-99b8-bad02e7c2b38" "c48a0272-5989-446f-9fa6-3b4084c70a47")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

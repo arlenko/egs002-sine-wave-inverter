@@ -1,0 +1,258 @@
+(footprint "TO-247-220-3_Vertical"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TO-247-3, Vertical, RM 5.45mm, see https://toshiba.semicon-storage.com/us/product/mosfet/to-247-4l.html, generated with kicad-footprint-generator TO_SOT_THT_generate.py")
+	(tags "TO-247-3 Vertical RM 5.45mm")
+	(property "Reference" "REF**"
+		(at 5.45 -3.28 0)
+		(layer "F.SilkS")
+		(uuid "ef546c2f-46cc-4973-baa6-33aface75ebd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TO-247-220-3_Vertical"
+		(at 5.45 3.65 0)
+		(layer "F.Fab")
+		(uuid "c20ed17d-0415-4259-9c95-b7fac89ae16a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ece0913-9f3a-484f-800d-0da6f0cb2581")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "086da744-1a40-4f10-9a91-6bf7dc6ed0f0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.61 -2.44)
+		(end -1.51 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2961edf2-3766-4ab6-b116-0fcb56c336b7")
+	)
+	(fp_line
+		(start -2.61 2.81)
+		(end -2.61 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "072023a3-0a4e-4698-adfd-186e7d4f4974")
+	)
+	(fp_line
+		(start 1.51 -2.44)
+		(end 3.94 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f8d90f9-2a37-44a9-96dc-8f77b1b4a7b3")
+	)
+	(fp_line
+		(start 3.645 -2.44)
+		(end 3.645 -2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1bba59df-5984-40d1-a33b-06720311bba6")
+	)
+	(fp_line
+		(start 6.96 -2.44)
+		(end 9.39 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f93e8f1d-8ab8-4df4-8a1f-328c0a77b468")
+	)
+	(fp_line
+		(start 7.255 -2.44)
+		(end 7.255 -2.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f99d1e6e-3c5d-46e4-ad2d-692911350021")
+	)
+	(fp_line
+		(start 12.41 -2.44)
+		(end 13.51 -2.44)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "27fc764e-275e-4097-9e69-eba561879ea0")
+	)
+	(fp_line
+		(start 13.51 -2.44)
+		(end 13.51 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a3ea2340-cca9-4cf0-b094-8cc55653ac15")
+	)
+	(fp_line
+		(start 13.51 2.81)
+		(end -2.61 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "adb3e64c-27f6-4ee0-ae1c-99962c3d34a0")
+	)
+	(fp_rect
+		(start -2.75 -2.58)
+		(end 13.65 2.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "abd5ac4b-a50e-4820-b9b0-086538b40352")
+	)
+	(fp_line
+		(start 3.645 -2.33)
+		(end 3.645 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e74f254f-be7b-45cc-b3b2-120ff72e90d9")
+	)
+	(fp_line
+		(start 7.255 -2.33)
+		(end 7.255 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "35f640a2-5c9b-4ded-b28a-107f0226b02a")
+	)
+	(fp_rect
+		(start -2.5 -2.33)
+		(end 13.4 2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8e933c7b-b47b-4152-b403-4d4cc28dc7f0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.45 0.19 0)
+		(layer "F.Fab")
+		(uuid "c0256c0e-b8c8-4551-a9f2-cad61ca1badf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9b329ba1-52c4-4034-9173-51818851702e")
+	)
+	(pad "1" thru_hole rect
+		(at 1.952 0)
+		(size 1.905 4.5)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2aa607a4-d6b5-4ab6-99d4-1d6d482c6574")
+	)
+	(pad "2" thru_hole oval
+		(at 5.45 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "21dce4ab-7440-40f1-af49-1e827a56b5a7")
+	)
+	(pad "3" thru_hole roundrect
+		(at 8.948 0)
+		(size 2.105 4.5)
+		(drill 1.1
+			(offset 0.1 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.1049868766)
+		(uuid "3d349cc3-c565-4ee7-91ee-b7777ff148a9")
+	)
+	(pad "3" thru_hole roundrect
+		(at 10.9 0)
+		(size 2.5 4.5)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.08)
+		(uuid "2a34e685-1619-4be7-ad85-7f26161cc122")
+	)
+	(group ""
+		(uuid "9bcd2412-7cb5-44f0-b4d2-5dcf30cc0f64")
+		(members "2aa607a4-d6b5-4ab6-99d4-1d6d482c6574" "3d349cc3-c565-4ee7-91ee-b7777ff148a9")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-247-3_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
